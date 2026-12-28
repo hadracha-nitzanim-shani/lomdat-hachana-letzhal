@@ -54,7 +54,7 @@ button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 /* ---------- layout ---------- */
 .wrap{max-width:1320px;margin:0 auto;padding:0 28px}
 .screen{display:none;padding:44px 0 120px}
-.screen[data-screen="0"]{padding-top:0}
+.screen[data-screen="0"]{padding-top:0;padding-bottom:84px}
 .screen.on{display:block;animation:screenIn .55s cubic-bezier(.22,1,.36,1)}
 @keyframes screenIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
 .kicker{display:inline-flex;align-items:center;gap:8px;background:var(--pale);color:var(--navy);
@@ -70,7 +70,7 @@ h2.title{font-size:clamp(30px,3.6vw,46px);font-weight:800;color:var(--navy);marg
 .hero::after{content:"";position:absolute;width:340px;height:340px;border-radius:50%;border:60px solid rgba(255,255,255,.05);
   bottom:-210px;inset-inline-start:6%}
 .hero-in{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;
-  padding-top:64px;padding-bottom:64px}
+  padding-top:30px;padding-bottom:40px}
 .hero h1{font-size:clamp(40px,4.6vw,64px);font-weight:900;line-height:1.08;margin:18px 0 16px}
 .hero h1 .hl{color:var(--sky)}
 .hero h1 .hl2{box-shadow:inset 0 -.32em 0 var(--red)}
